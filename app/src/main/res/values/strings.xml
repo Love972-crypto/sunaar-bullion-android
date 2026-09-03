@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sunaar Bullion</string>
+    <string name="brand_name">Sunaar</string>
+    <string name="brand_subtitle">BULLION</string>
+    <string name="sign_in_title">Apna vendor select karein</string>
+    <string name="sign_in_body">Har baar live list se apna vendor naam select karein. Arihant BUY attempt aur confirmed order apne aap Goldybike ko report hoga.</string>
+    <string name="select_vendor">Vendor name</string>
+    <string name="continue_securely">Continue securely</string>
+    <string name="retry_vendor_list">Vendor list dobara load karein</string>
+    <string name="quote_form_title">Record purchase intent</string>
+    <string name="quote_form_body">Product select karke required quantity poore grams me bharein. Submit par latest server quote Sheet me securely record hoga. Uske baad hi Arihant khulega.</string>
+    <string name="select_product">Product</string>
+    <string name="retry_products">Products dobara load karein</string>
+    <string name="quantity_grams">Quantity (GM)</string>
+    <string name="submit_quote">Submit &amp; record quote</string>
+    <string name="retry_quote_save">Retry Save</string>
+    <string name="quote_recorded">Quote securely recorded</string>
+    <string name="old_quote_recorded">Old quote recorded — fresh rate dobara select karein</string>
+    <string name="quote_snapshot_disclaimer">Rate snapshot hai; Arihant ka final execution rate badal sakta hai. BUY se pehle Arihant rate confirm karein.</string>
+    <string name="no_total_note">No total is calculated here. Arihant remains the final source for order value and execution.</string>
+    <string name="open_arihant_after_quote">Open Arihant</string>
+    <string name="change_vendor">Change vendor</string>
+    <string name="open_arihant">Open Arihant</string>
+    <string name="sync_now">Sync</string>
+    <string name="sign_out">Sign out</string>
+    <string name="tracking_active">Automatic tracking active</string>
+    <string name="checking_browser">Checking secure browser&#8230;</string>
+    <string name="privacy_note_prefixed">Secure: Sunaar aapka Arihant password, OTP, payment detail ya cookies nahi padhta.</string>
+</resources>

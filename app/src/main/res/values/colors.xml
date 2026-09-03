@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sunaar_maroon">#74172B</color>
+    <color name="sunaar_maroon_dark">#4C0B1A</color>
+    <color name="sunaar_gold">#C6912B</color>
+    <color name="sunaar_gold_soft">#E4C98E</color>
+    <color name="sunaar_ivory">#FBF6EA</color>
+    <color name="sunaar_surface">#FFFDF8</color>
+    <color name="sunaar_ink">#261B18</color>
+    <color name="sunaar_muted">#786B64</color>
+    <color name="sunaar_green">#18794E</color>
+    <color name="white">#FFFFFF</color>
+</resources>
